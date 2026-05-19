@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contacto VIPPER Seguridad Integral SAC - Encuentra nuestra ubicación, mapa y formulario de contacto. Lima, Perú." />
+  <title>Contacto y Ubicación | VIPPER Seguridad Integral</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+
+  <!-- ===================== NAVEGACIÓN ===================== -->
+  <nav class="navbar scrolled" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-logo">
+        <img src="logo.png" alt="VIPPER Seguridad Integral">
+        <div class="brand">
+          <span class="brand-name">VIPPER</span>
+          <span class="brand-tag">Seguridad Integral</span>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="index.html#nosotros">Nosotros</a></li>
+        <li class="has-dropdown">
+          <a href="#">Servicios <i class="fas fa-chevron-down arrow"></i></a>
+          <ul class="dropdown">
+            <li><a href="servicios/vigilancia.html"><i class="fas fa-user-shield"></i> Vigilancia Privada</a></li>
+            <li><a href="servicios/eventos.html"><i class="fas fa-building-shield"></i> Seguridad de Eventos</a></li>
+            <li><a href="servicios/custodia.html"><i class="fas fa-truck-ramp-box"></i> Custodia y Transporte</a></li>
+          </ul>
+        </li>
+        <li class="has-dropdown active">
+          <a href="#">Contacto <i class="fas fa-chevron-down arrow"></i></a>
+          <ul class="dropdown">
+            <li><a href="contacto.html"><i class="fas fa-location-dot"></i> Ubicación y Mapa</a></li>
+            <li><a href="#formulario"><i class="fas fa-envelope-open-text"></i> Solicitar Cotización</a></li>
+            <li><a href="https://wa.me/51999999999" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp Directo</a></li>
+          </ul>
+        </li>
+      </ul>
+      <a href="#formulario" class="btn-cta">
+        <i class="fas fa-shield-halved"></i> Cotizar
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===================== PAGE HERO ===================== -->
+  <section class="page-hero">
+    <div class="container">
+      <span class="badge"><i class="fas fa-headset"></i> Estamos para atenderte</span>
+      <h1>Contacto <span>y Ubicación</span></h1>
+      <p>Comunícate con nosotros por cualquiera de los siguientes medios. Nuestro equipo está disponible 24/7 para atender tus consultas y solicitudes de cotización.</p>
+      <div class="breadcrumb">
+        <a href="index.html">Inicio</a>
+        <i class="fas fa-chevron-right"></i>
+        <span style="color: var(--white);">Contacto</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MAPA ===================== -->
+  <section class="map-section" id="ubicacion">
+    <div class="container">
+      <div class="services-header reveal">
+        <span class="section-tag">Nuestra Ubicación</span>
+        <h2 class="section-title">Visítanos en <span>nuestras oficinas</span></h2>
+        <p class="section-subtitle">
+          Estamos ubicados en Lima, Perú. Te invitamos a visitarnos para conocer nuestras instalaciones y conversar sobre tus necesidades de seguridad.
+        </p>
+      </div>
+
+      <div class="map-wrapper reveal">
+        <!-- 🗺️ MAPA DE GOOGLE MAPS - Ubicación oficial de VIPPER -->
+        <iframe
+          src="https://maps.google.com/maps?q=-11.9363668,-76.9572746&hl=es&z=17&output=embed"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Ubicación VIPPER Seguridad Integral">
+        </iframe>
+
+        <!-- Tarjeta flotante sobre el mapa -->
+        <div class="map-pin-card">
+          <h4><i class="fas fa-location-dot" style="color: var(--gold);"></i> VIPPER Seguridad</h4>
+          <p>Lima, Perú<br>Visita nuestras oficinas o contáctanos para coordinar una reunión.</p>
+          <a href="https://maps.app.goo.gl/Mr6yFEk5eLN2iGFh7" target="_blank" rel="noopener">
+            Cómo llegar <i class="fas fa-arrow-up-right-from-square"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FORMULARIO + INFO ===================== -->
+  <section class="contact" id="formulario">
+    <div class="container">
+      <div class="services-header reveal" style="margin-bottom: 50px;">
+        <span class="section-tag">Solicita tu Cotización</span>
+        <h2 class="section-title">Hablemos de tu <span>seguridad</span></h2>
+        <p class="section-subtitle">
+          Estamos disponibles para atenderte y brindarte la mejor solución de seguridad para tu empresa, evento o patrimonio.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info-card reveal">
+          <h3>Información de Contacto</h3>
+          <p>Comunícate con nosotros por cualquiera de los siguientes medios:</p>
+          <ul class="contact-list">
+            <li>
+              <div class="icon-box"><i class="fas fa-phone"></i></div>
+              <div class="info">
+                <span>Teléfono</span>
+                <strong>+51 999 999 999</strong>
+              </div>
+            </li>
+            <li>
+              <div class="icon-box"><i class="fab fa-whatsapp"></i></div>
+              <div class="info">
+                <span>WhatsApp</span>
+                <strong>+51 999 999 999</strong>
+              </div>
+            </li>
+            <li>
+              <div class="icon-box"><i class="fas fa-envelope"></i></div>
+              <div class="info">
+                <span>Correo</span>
+                <strong>contacto@vipperseguridad.com</strong>
+              </div>
+            </li>
+            <li>
+              <div class="icon-box"><i class="fas fa-location-dot"></i></div>
+              <div class="info">
+                <span>Dirección</span>
+                <strong>Lima, Perú</strong>
+              </div>
+            </li>
+            <li>
+              <div class="icon-box"><i class="fas fa-clock"></i></div>
+              <div class="info">
+                <span>Atención</span>
+                <strong>24 horas / 7 días a la semana</strong>
+              </div>
+            </li>
+          </ul>
+          <div class="contact-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="contact-form reveal">
+          <h3>Solicita tu cotización</h3>
+          <p>Completa el formulario y te contactaremos a la brevedad por WhatsApp.</p>
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" required placeholder="Juan Pérez">
+              </div>
+              <div class="form-group">
+                <label for="empresa">Empresa</label>
+                <input type="text" id="empresa" placeholder="Nombre de tu empresa">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Correo electrónico</label>
+                <input type="email" id="email" required placeholder="correo@empresa.com">
+              </div>
+              <div class="form-group">
+                <label for="telefono">Teléfono</label>
+                <input type="tel" id="telefono" required placeholder="+51 999 999 999">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="servicio">Servicio de interés</label>
+              <select id="servicio" required>
+                <option value="">Selecciona un servicio...</option>
+                <option>Vigilancia Privada y Resguardo</option>
+                <option>Seguridad para Empresas y Eventos</option>
+                <option>Custodia y Transporte de Valores</option>
+                <option>Otro / Asesoría general</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="mensaje">Mensaje</label>
+              <textarea id="mensaje" required placeholder="Cuéntanos sobre tus necesidades de seguridad..."></textarea>
+            </div>
+            <button type="submit" class="submit-btn">
+              <i class="fas fa-paper-plane"></i> Enviar Solicitud
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA BAND ===================== -->
+  <section class="cta-band">
+    <div class="container reveal">
+      <h2>¿Prefieres conversar <span>directamente?</span></h2>
+      <p>Escríbenos por WhatsApp y un asesor te atenderá personalmente en menos de 30 minutos.</p>
+      <a href="https://wa.me/51999999999?text=Hola%20VIPPER%2C%20me%20interesa%20conocer%20sus%20servicios"
+         class="btn-primary" target="_blank" rel="noopener">
+        <i class="fab fa-whatsapp"></i> Iniciar conversación
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="logo.png" alt="VIPPER">
+          <h4>VIPPER SEGURIDAD INTEGRAL SAC</h4>
+          <p>Tu seguridad es nuestra misión. Empresa peruana comprometida con brindar servicios de seguridad privada de excelencia.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Enlaces</h5>
+          <ul>
+            <li><a href="index.html"><i class="fas fa-chevron-right"></i> Inicio</a></li>
+            <li><a href="index.html#nosotros"><i class="fas fa-chevron-right"></i> Nosotros</a></li>
+            <li><a href="index.html#servicios"><i class="fas fa-chevron-right"></i> Servicios</a></li>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Contacto</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Servicios</h5>
+          <ul>
+            <li><a href="servicios/vigilancia.html"><i class="fas fa-chevron-right"></i> Vigilancia Privada</a></li>
+            <li><a href="servicios/eventos.html"><i class="fas fa-chevron-right"></i> Seguridad de Eventos</a></li>
+            <li><a href="servicios/custodia.html"><i class="fas fa-chevron-right"></i> Custodia de Valores</a></li>
+            <li><a href="contacto.html"><i class="fas fa-chevron-right"></i> Asesoría Personalizada</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contacto</h5>
+          <ul>
+            <li><a href="tel:+51999999999"><i class="fas fa-phone"></i> +51 999 999 999</a></li>
+            <li><a href="https://wa.me/51999999999"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+            <li><a href="mailto:contacto@vipperseguridad.com"><i class="fas fa-envelope"></i> Correo</a></li>
+            <li><a href="contacto.html"><i class="fas fa-location-dot"></i> Lima, Perú</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> VIPPER Seguridad Integral SAC. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/51999999999?text=Hola%20VIPPER,%20me%20interesa%20conocer%20sus%20servicios"
+     target="_blank" rel="noopener"
+     class="whatsapp-float"
+     aria-label="Contactar por WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
